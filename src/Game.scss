@@ -1,0 +1,63 @@
+html,body{
+    height:100%;
+    margin:0;
+}
+.App {
+  display: flex;
+  flex-direction: column;
+  justify-content: center; 
+  align-items: center;
+}
+
+.game {
+  display: flex;
+  justify-content:center;
+  align-items: center;
+  gap: 20px;
+  font-family: sans-serif;
+
+  .buttons {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
+    gap: 10px;
+
+    button {
+      padding: 15px;
+      font-size: 16px;
+      border-radius: 8px;
+      border: none;
+      cursor: pointer;
+      transition: transform 0.2s;
+
+      &:hover {
+        transform: scale(1.05);
+      }
+    }
+  }
+
+  .result {
+    display: flex;
+    gap: 20px;
+    font-size: 18px;
+
+    .correct {
+      color: green;
+      font-weight: bold;
+    }
+
+    .fail {
+      color: red;
+      font-weight: bold;
+    }
+
+    .won {
+      color: gold;
+      font-weight: bold;
+    }
+
+    .lost {
+      color: crimson;
+      font-weight: bold;
+    }
+  }
+}
